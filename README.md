@@ -1,4 +1,6 @@
 # FromPointToProbGBDT_public
+Joint work with Marie-Pier Côté, my research supervisor at Université Laval.
+
  This repo contains the code for the article "From point to probabilistic GBDT 
  for claim frequency and severity prediction" in R published in the European Actuarial Journal.
  
